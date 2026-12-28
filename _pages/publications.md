@@ -8,7 +8,7 @@ redirect_from:
   - /publications.html
 ---
 
-
+- [CLIPtone-GO: Geometry-Aware, Gradient-Orthogonalized Text-Guided Color Tone Adjustment, CVPR 2026](https://ieeexplore.ieee.org/abstract/document/11698227)
 {% include base_path %}
 - [COT-AD: cotton analysis dataset, ICIP 2025](https://ieeexplore.ieee.org/abstract/document/11084734)
 
