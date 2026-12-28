@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Applied Scientist at Microsoft, India. My current aspiration is to bridge the gap between academic research and industry product development. Currently working on evals for Copilot Workspaces.
+I am working as Applied Scientist at Microsoft, India. My current aspiration is to bridge the gap between academic research and industry product development. Currently working on evals for Copilot Workspaces.
 
 I finished my PhD (May 2026) in [Computer Science Department](https://www.ashoka.edu.in/department/department-of-cs/) from [Ashoka University](https://www.ashoka.edu.in/) under [Dr. Debayan Gupta](https://www.ashoka.edu.in/profile/debayan-gupta/) and co-advisor  [Dr. Indra Deep Mastan](https://www.iitbhu.ac.in/dept/cse/people/indracse). I worked on ***Vision-Language models*** for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes.
 
@@ -20,10 +20,12 @@ I began my research career at [IITGn](https://www.iitgn.ac.in/) under [Dr. Dines
   Robust Representations, Multimodal Learning,  Generative Models, Transfer Learning.
 
 ### Work Experience:   
-   . Data Analyst at Tata Consultancy Services, Delhi [Sept, 2014 - July, 2017]
    . Research Fellow at Mphasis (Nov, 2020 - Dec 2023)
+   . Data Analyst at Tata Consultancy Services, Delhi [Sept, 2014 - July, 2017]
+   
 
 ### Education:
+   . PhD in Computer Science from Ashoka University (Feb 2019-May2026)
    . PGDIIT at Indian Institute of Technology Gandhinagar (July 2017 - Dec 2018).   
    . M.Tech in Computer Science from Banasthali Vidyapith (Research Intern at C-DAC, Noida) [2012-2014].   
    . B.Tech in Computer Science from Maharishi Dayanand University[2008-2012].
