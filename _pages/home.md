@@ -7,8 +7,9 @@ redirect_from:
   - /home/
   - /home.html
 ---
+I am an **Applied Scientist** at Microsoft, India. My current aspiration is to bridge the gap between academic research and industry product development. Currently working on evals for Copilot Workspaces.
 
-PhD student **(submitted thesis)** in the [Computer Science Department](https://www.ashoka.edu.in/department/department-of-cs/) at [Ashoka University](https://www.ashoka.edu.in/) under the supervision of [Dr. Debayan Gupta](https://www.ashoka.edu.in/profile/debayan-gupta/) and co-supervision of [Dr. Indra Deep Mastan](https://www.iitbhu.ac.in/dept/cse/people/indracse). I am working with ***Vision-Language models*** for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes. [Know Me More](https://chandagrover.github.io/about/)
+I finished my PhD (May 2026) in Computer Science Department from Ashoka University. under Dr. Debayan Gupta and co-advisor is Dr. Indra Deep Mastan. I worked on Vision-Language models for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes.[Know Me More](https://chandagrover.github.io/about/)
 
 ### News
 [ObjMST: Object-Focused Multimodal Style Transfer](https://www.sciencedirect.com/science/article/abs/pii/S0167865525000820) got accepted for **CVPR Workshop 2025** (**CVEU**, AI for Creative Visual Content Generation, Editing and Understanding) and Pattern Recognition Letters (PRL 2025).
