@@ -9,7 +9,7 @@ redirect_from:
 ---
 I am an **Applied Scientist** at Microsoft, India. My current aspiration is to bridge the gap between academic research and industry product development. Currently working on evals for Copilot Workspaces.
 
-I finished my PhD (May 2026) in Computer Science Department from Ashoka University under Dr. Debayan Gupta and co-advisor Dr. Indra Deep Mastan. I worked on Vision-Language models for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes.[Know Me More](https://chandagrover.github.io/about/)
+I finished my PhD (May 2026) in Computer Science Department from Ashoka University under Dr. Debayan Gupta and co-advisor Dr. Indra Deep Mastan. I worked on Vision-Language models for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes. [Know Me More](https://chandagrover.github.io/about/)
 
 ### News
 [CLIPtone-GO: Geometry-Aware, Gradient-Orthogonalized Text-Guided Color Tone Adjustment](https://ieeexplore.ieee.org/abstract/document/11698227), CVPR Workshop 2026.
