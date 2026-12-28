@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Overview"
 title_separator          : "-"
 name                     : &name "Chanda Grover Kamra"
-description              : &description "PhD Research Scholar"
+description              : &description "Applied Scientist @ Microsoft"
 url                      : https://chandagrover.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chandagrover.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Chanda Grover Kamra"
   avatar           : "chanda_2023.jpg"
-  bio              : "Ph.D. student in Computer Science @ Ashoka University"
-  location         : "Mohali, Punjab, India"
+  bio              : "Applied Scientist @ Microsoft"
+  location         : "Hyderabad, Telangana, India"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=6NmTwJUAAAAJ&hl=en"
-  email            : "chanda.grover_phd19@ashoka.edu.in"
+  email            : "ckamra@microsoft.com"
   researchgate     : #"https://www.researchgate.net/profile/Chanda_Grover"
   uri              : #"https://sites.google.com/a/ashoka.edu.in/chanda-grover/home"
   bitbucket        :
