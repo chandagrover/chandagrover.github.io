@@ -10,7 +10,7 @@ redirect_from:
 
 I am an Applied Scientist at Microsoft, India. My current aspiration is to bridge the gap between academic research and industry product development. Currently working on evals for Copilot Workspaces.
 
-I finished my PhD (May 2026) in [Computer Science Department](https://www.ashoka.edu.in/department/department-of-cs/) from [Ashoka University](https://www.ashoka.edu.in/). under [Dr. Debayan Gupta](https://www.ashoka.edu.in/profile/debayan-gupta/) and co-advisor is [Dr. Indra Deep Mastan](https://www.iitbhu.ac.in/dept/cse/people/indracse). I worked on ***Vision-Language models*** for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes.
+I finished my PhD (May 2026) in [Computer Science Department](https://www.ashoka.edu.in/department/department-of-cs/) from [Ashoka University](https://www.ashoka.edu.in/) under [Dr. Debayan Gupta](https://www.ashoka.edu.in/profile/debayan-gupta/) and co-advisor  [Dr. Indra Deep Mastan](https://www.iitbhu.ac.in/dept/cse/people/indracse). I worked on ***Vision-Language models*** for controllable image transformations, specifically on making image edits semantic-aware, so that object identity and spatial structure remain intact under style or text-guided changes.
 
 My long term goal is to learn  ***enriched universal/omni representations*** within the latent spaces of large-scale generative models and leveraging them for real-world tasks. 
 
